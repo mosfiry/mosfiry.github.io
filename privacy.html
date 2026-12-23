@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — عالم الإتصالات Alam POS</title>
+<meta name="description" content="سياسة خصوصية تطبيق Alam POS من عالم الإتصالات، بما في ذلك استخدام Google Drive appDataFolder.">
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;margin:0;background:#f6f7f9;color:#1f2430;line-height:1.85}
+  header{background:#14532d;color:#fff;padding:28px 20px;text-align:center}
+  header h1{margin:0;font-size:26px}
+  main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+  section{background:#fff;border:1px solid #e3e6ea;border-radius:12px;padding:20px 22px;margin:18px 0}
+  h2{margin-top:0;color:#14532d;font-size:20px}
+  ul{padding-right:20px}
+  a{color:#14532d;font-weight:600}
+  code{background:#eef2f7;padding:1px 6px;border-radius:6px;direction:ltr;unicode-bidi:isolate}
+  .updated{color:#6b7280;font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<header><h1>سياسة الخصوصية — عالم الإتصالات (Alam POS)</h1></header>
+<main>
+<p class="updated">آخر تحديث: 23 ديسمبر 2026</p>
+
+<section>
+<h2>١) من نحن</h2>
+<p>
+تطبيق <strong>Alam POS</strong> («التطبيق») مطوَّر ومشغَّل من قِبل <strong>عالم الإتصالات</strong> («نحن»).
+توضح هذه السياسة كيفية تعامل التطبيق مع البيانات عند استخدامه، بما في ذلك بيانات حساب Google
+التي يصل إليها التطبيق فقط عندما يطلب المستخدم ذلك صراحةً من داخل التطبيق.
+للتواصل بشأن الخصوصية: <a href="mailto:mosfiry@gmail.com">mosfiry@gmail.com</a>.
+</p>
+</section>
+
+<section>
+<h2>٢) البيانات التي يعالجها التطبيق على الجهاز</h2>
+<p>يعمل التطبيق أساسًا على جهاز المستخدم. تُحفظ بيانات نقطة البيع (المنتجات، الفواتير، العملاء،
+الموردون، المصروفات، والتقارير) محليًا على الجهاز في قاعدة بيانات التطبيق، ولا تُرسَل إلى خوادمنا
+لأغراض إعلانية أو تسويقية.</p>
+</section>
+
+<section>
+<h2>٣) الوصول إلى Google Drive — إذن drive.appdata</h2>
+<p>
+عندما يختار المستخدم من داخل التطبيق: «المزيد ← النسخ على حساب Google ← ربط الحساب»،
+يطلب التطبيق إذن Google التالي فقط:
+</p>
+<ul>
+  <li><code>https://www.googleapis.com/auth/drive.appdata</code></li>
+</ul>
+<p>يمنح هذا الإذن التطبيقَ الوصولَ إلى <strong>مجلد بيانات التطبيق المخفي فقط</strong>
+(<code>appDataFolder</code>) داخل حساب Google Drive الخاص بالمستخدم، ولا يمنح أي وصول إلى
+بقية ملفات Drive أو صور المستخدم أو مستنداته الأخرى.</p>
+<p><strong>كيفية الاستخدام:</strong></p>
+<ul>
+  <li>إنشاء مجلد مخفي خاص بالتطبيق داخل Drive (<code>appDataFolder</code>) عند ربط الحساب.</li>
+  <li>حفظ ملف نسخة احتياطية واحد من بيانات التطبيق (مثل ملف قاعدة البيانات/النسخة الاحتياطية) داخل هذا المجلد المخفي فقط، عندما يضغط المستخدم على «نسخ احتياطي».</li>
+  <li>قراءة/تنزيل نفس ملف النسخة الاحتياطية لاحقًا عندما يطلب المستخدم «الاستعادة»، للتحقق من سلامته واسترجاع بياناته على جهازه.</li>
+</ul>
+<p><strong>حدود صارمة للاستخدام:</strong></p>
+<ul>
+  <li>لا يقرأ التطبيق ولا يعدّل ولا يحذف أي ملفات في Drive خارج مجلد <code>appDataFolder</code> الخاص بالتطبيق.</li>
+  <li>لا تُستخدم بيانات Google لأي غرض غير النسخ الاحتياطي والاستعادة المطلوبين من المستخدم داخل التطبيق.</li>
+  <li>لا تُباع بيانات Google ولا تُشارك مع أي طرف ثالث لأغراض إعلانية.</li>
+  <li>لا يطلب التطبيق أي أذونات Drive أوسع (مثل الوصول إلى جميع الملفات).</li>
+</ul>
+<p>
+يخضع استخدام التطبيق لمعلومات Google الواردة من Google APIs لسياسة
+<a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>
+بما في ذلك متطلبات الاستخدام المحدود (Limited Use).
+</p>
+</section>
+
+<section>
+<h2>٤) تسجيل الدخول بـ Google</h2>
+<p>
+يستخدم التطبيق تسجيل الدخول عبر Google (OAuth 2.0) فقط لربط حساب المستخدم لغرض النسخ الاحتياطي
+المذكور أعلاه. نصل إلى معلومات الحساب الأساسية اللازمة لعملية الربط، ولا نستخدمها لأي غرض آخر.
+يمكن للمستخدم إلغاء ربط الحساب في أي وقت من داخل التطبيق، أو إلغاء إذن التطبيق من صفحة
+«أذونات الطرف الثالث» في حساب Google الخاص به.
+</p>
+</section>
+
+<section>
+<h2>٥) التخزين والاحتفاظ والحذف</h2>
+<ul>
+  <li>تبقى بيانات التطبيق على الجهاز حتى يحذفها المستخدم أو يلغي تثبيت التطبيق.</li>
+  <li>تبقى النسخة الاحتياطية في مجلد <code>appDataFolder</code> في Drive حتى يحذفها المستخدم من Drive أو يلغي إذن التطبيق.</li>
+  <li>عند إلغاء ربط الحساب من داخل التطبيق، يتوقف التطبيق عن الوصول إلى Drive.</li>
+</ul>
+</section>
+
+<section>
+<h2>٦) مشاركة البيانات</h2>
+<p>
+لا نبيع بيانات المستخدمين ولا نشاركها مع أطراف ثالثة لأغراض تسويقية. لا يُرسَل أي محتوى من نسخة
+Drive الاحتياطية إلى خوادمنا؛ فالملف يبقى داخل حساب Google الخاص بالمستخدم.
+</p>
+</section>
+
+<section>
+<h2>٧) الأمان</h2>
+<p>
+تتم الاتصالات مع Google عبر بروتوكولات OAuth 2.0 وHTTPS الآمنة. يُخزَّن رمز الوصول على الجهاز
+بشكل آمن ولا يُشارك مع أي جهة خارجية.
+</p>
+</section>
+
+<section>
+<h2>٨) حقوق المستخدم والتغييرات والتواصل</h2>
+<ul>
+  <li>يمكن للمستخدم طلب حذف بياناته أو الاستفسار عنها عبر: <a href="mailto:mosfiry@gmail.com">mosfiry@gmail.com</a>.</li>
+  <li>قد نحدّث هذه السياسة من وقت لآخر، وسيظهر تاريخ آخر تحديث في أعلى هذه الصفحة.</li>
+  <li>للاطلاع على شروط استخدام التطبيق: <a href="terms.html">شروط الخدمة</a>.</li>
+  <li>الصفحة الرئيسية للتطبيق: <a href="index.html">عالم الإتصالات — Alam POS</a>.</li>
+</ul>
+</section>
+</main>
+</body>
+</html>
